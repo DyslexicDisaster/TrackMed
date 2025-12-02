@@ -1,0 +1,7 @@
+{
+  "name": "TrackMed",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
